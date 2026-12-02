@@ -1,0 +1,4 @@
+pandas>=2.0
+xlsxwriter>=3.0
+openpyxl>=3.1   # used by the test suite to read the report back
+pytest>=7.0

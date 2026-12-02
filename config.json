@@ -1,0 +1,12 @@
+{
+  "dayfirst": false,
+  "shop_from_filename": true,
+  "currency": "PLN",
+  "columns": {
+    "date": ["data", "order date", "sale date", "datum"],
+    "shop": ["sklep", "store", "location"],
+    "product": ["produkt", "item", "nazwa"],
+    "quantity": ["qty", "ilosc", "liczba"],
+    "amount": ["kwota", "total", "value", "wartosc", "sum"]
+  }
+}
